@@ -1,8 +1,6 @@
 Muv-Luv / Project MIKHAIL TSF Emblems Pack (Transparent PNG)
-============================================================
 
-Contents
---------
+## Contents
 - EMBLEMS_PREVIEW_SHEET.png
     Quick visual reference chart of all 35 TSF squadron emblems plus the Alternative IV UN emblem.
 
@@ -20,6 +18,5 @@ Contents
 - un_and_nations_448x448/  (14 PNGs, 448 x 448, transparent background)
     United Nations Force (Alternative IV) crest plus 13 national flags/markings.
 
-Credits
--------
+Credits: 
 Original emblem artwork from Muv-Luv / Project MIKHAIL (aNCHOR Inc.).
